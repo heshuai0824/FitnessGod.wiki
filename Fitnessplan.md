@@ -1,7 +1,11 @@
-Welcome to the Fitnessplan wiki! This is an app that can be tailored for individuals to reduce fat and weight
+Fitness plan application is welcome
 
-There are all kinds of fitness and fat reduction material
+This is the application for registering the exercise.
 
-Record your daily status
+Can record lifting, squeezing on bench, crony, etc.
 
-Use Fitnessplan every day, live younger
+The training program is waiting for you.
+
+You can set small goals in your application
+
+Get your fitness program started
